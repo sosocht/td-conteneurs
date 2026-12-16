@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>TD Les conteneurs · Team 1 · Tarifs et coûts de transport</title>
-<link rel="icon" href="../assets/logo-iut.png">
+<link rel="icon" type="image/svg+xml" href="../assets/bateau.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">
@@ -137,7 +137,7 @@ img.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(-
 .sens .l b{font-weight:600}
 
 /* S5 exemple : le trajet en photos, la facture, puis le coût par produit */
-#s5 .g{flex:1;min-height:0;display:grid;grid-template-columns:25% 1fr 31%;gap:1.5vw}
+#s5 .g{flex:1;min-height:0;display:grid;grid-template-columns:25% 1fr 31%;gap:1.5vw;align-items:stretch}
 .trajet{display:flex;flex-direction:column;gap:1vh;min-height:0}
 .trajet .p{flex:1;min-height:0;position:relative}
 .trajet .p .chip{position:absolute;left:.8vw;top:1.2vh;font-size:var(--fs-sm)}
@@ -162,6 +162,49 @@ img.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(-
 .inco .m{display:grid;grid-template-columns:3.2em 1fr;gap:.7vw;align-items:baseline;line-height:1.25}
 .inco .m b{font-weight:600;color:var(--bleu)}
 
+
+/* choix de Sofian : 1E 2B 3E 4A 5B 6B */
+.mb{display:flex;flex-direction:column;gap:.9vh;flex:1;justify-content:center;min-height:0}
+.mb .r{display:grid;grid-template-columns:5.6em 1fr;gap:.6vw;align-items:center}
+.mb .br{border-radius:999px;padding:.45vh .8vw;color:#fff;font-weight:600;white-space:nowrap;background:var(--encre)}
+.mb .br.b{background:var(--bleu)}.mb .br em{font-style:normal;font-weight:400}
+.mb .k{display:flex;gap:.4vw;flex-wrap:nowrap;margin-top:.6vh}.mb .k .chip{font-size:var(--fs-sm)}
+.frise{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.8vh;min-height:0}
+.frise .c3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1vw;text-align:center;line-height:1.3}
+.frise .c3 b.gros{margin-bottom:.6vh}.frise .c3 strong{display:block;font-weight:600;font-size:clamp(16px,1.35vw,1.3rem)}
+.frise .c3 span{color:var(--sourdine)}
+.frise .axe{height:.8vh;border-radius:999px;background:linear-gradient(90deg,rgba(29,155,240,.25),var(--bleu));position:relative;margin:0 2vw}
+.frise .axe i{position:absolute;top:50%;width:2.6vh;height:2.6vh;border-radius:999px;background:#fff;border:.6vh solid var(--encre);transform:translate(-50%,-50%)}
+.couches{flex:1;display:flex;flex-direction:column;gap:1.2vh;min-height:0;justify-content:center}
+.couches .z{display:grid;grid-template-columns:1fr 34%;gap:1.2vw;align-items:end}
+.couches .py{display:flex;flex-direction:column;gap:.6vh;align-items:center;font-weight:600}
+.couches .py div{text-align:center;padding:.8vh;border-radius:12px;background:#fff;border:1px solid var(--encre)}
+.couches .py div.on{background:var(--encre);color:#fff;padding:1.2vh}
+.couches .sc{display:flex;flex-direction:column;gap:.8vh}
+.couches .sc div{border-radius:14px;padding:1vh .9vw;color:#fff;line-height:1.3}
+.bal{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.4vh;min-height:0}
+.bal svg{width:100%;height:auto;display:block}
+.bal .col2{display:grid;grid-template-columns:1.2fr 1fr;gap:1.6vw}
+.bal .lst{display:grid;grid-template-columns:auto 1fr;gap:1vh .8vw;align-items:baseline;line-height:1.25}
+.bal .lst b{font-size:clamp(17px,1.55vw,1.5rem);font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.bal .lab.r{color:var(--rouge)}.bal .lab.v{color:var(--vert)}
+.ticket{background:#fff;font-family:ui-monospace,Menlo,monospace;font-size:clamp(13px,1.1vw,1.05rem);padding:2.2vh 1.6vw 2.6vh;position:relative;filter:drop-shadow(0 2px 6px rgba(0,0,0,.16));display:flex;flex-direction:column;min-height:0;margin-bottom:1.2vh}
+.ticket:after{content:"";position:absolute;left:0;right:0;bottom:-1.1vh;height:1.2vh;background:linear-gradient(-45deg,transparent 7px,#fff 0) 0 0/14px 100% repeat-x,linear-gradient(45deg,transparent 7px,#fff 0) 0 0/14px 100% repeat-x;transform:scaleY(-1)}
+.ticket .hd{text-align:center;line-height:1.5;border-bottom:1px dashed #333;padding-bottom:1vh;margin-bottom:.6vh}
+.ticket .hd b{font-size:1.25em;letter-spacing:.06em}
+.ticket .l{display:flex;align-items:baseline;gap:.5vw;flex:1;align-items:center}
+.ticket .l u{flex:1;border-bottom:1px dotted #777;text-decoration:none;transform:translateY(.4em)}
+.ticket .l.f{font-weight:700;color:var(--bleu)}
+.ticket .t{border-top:1px dashed #333;margin-top:.6vh;padding-top:1vh;font-weight:700;font-size:1.6em;display:flex;justify-content:space-between}
+.ticket .ft{line-height:1.5;margin-top:.6vh}
+.ticket .code{height:4vh;margin-top:1vh;background:repeating-linear-gradient(90deg,#0a0a0a 0 2px,#fff 2px 4px,#0a0a0a 4px 7px,#fff 7px 9px,#0a0a0a 9px 10px,#fff 10px 14px)}
+.mod3{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1vh;min-height:0}
+.mod3 .c{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.6vw;text-align:center;line-height:1.25}
+.mod3 svg{width:3.6vh;height:3.6vh;fill:var(--encre);display:block;margin:0 auto .5vh}
+.mod3 .c > div:first-child svg{fill:var(--bleu)}
+.mod3 b{display:block;font-size:clamp(17px,1.5vw,1.45rem);font-weight:600;letter-spacing:-.02em;margin:.3vh 0}
+.mod3 span{color:var(--sourdine);font-size:var(--fs-sm)}
+
 /* notes orateur (touche N), modifiables */
 .notes{display:none}
 #note{position:fixed;left:var(--g);right:2.6vw;bottom:6vh;z-index:80;background:var(--encre);color:#fff;border-radius:var(--r);padding:2vh 1.6vw;font-size:clamp(15px,1.25vw,1.2rem);line-height:1.5;max-height:46vh;overflow:auto;display:none;white-space:pre-wrap;box-shadow:0 12px 40px rgba(10,10,10,.35);outline:none}
@@ -181,7 +224,7 @@ img.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(-
 </head>
 <body>
 <nav class="rail" aria-label="Sommaire">
-  <a class="tete" href="#s1" aria-label="Première slide"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="11" width="34" height="19" rx="3" fill="#1d9bf0"/><g stroke="#fff" stroke-width="2"><line x1="11" y1="14" x2="11" y2="27"/><line x1="17" y1="14" x2="17" y2="27"/><line x1="23" y1="14" x2="23" y2="27"/><line x1="29" y1="14" x2="29" y2="27"/></g></svg></a>
+  <a class="tete" href="#s1" aria-label="Première slide"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="12" width="7" height="6" rx="1" fill="#0a0a0a"/><rect x="17" y="8" width="7" height="10" rx="1" fill="#1d9bf0"/><rect x="25" y="12" width="7" height="6" rx="1" fill="#ff0000"/><path d="M3 20h34l-5 10H8z" fill="#0a0a0a"/><path d="M4 34c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2 3-2 6-2" fill="none" stroke="#1d9bf0" stroke-width="2.4" stroke-linecap="round"/></svg></a>
   <div class="liens"><a href="#s1">1</a><a href="#s2">2</a><a href="#s3">3</a><a href="#s4">4</a><a href="#s5">5</a></div>
   <div class="bar"><i></i></div>
 </nav>
@@ -211,12 +254,14 @@ img.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(-
       </div>
     </article>
     <div class="fac">
-      <div class="carte">
-        <p class="lab">Ce qui fait le prix</p>
-        <p class="lig"><b>Acier</b><span>la matière première</span></p>
-        <p class="lig"><b>Taille</b><span>40 pieds neuf : × 1,4 le prix d'un 20 pieds</span></p>
-        <p class="lig"><b>État</b><span>neuf : environ + 70 % face à l'occasion</span></p>
-        <p class="lig"><b>Lieu</b><span>moins cher près d'un grand port</span></p>
+      <div class="mb">
+        <p class="lab">Taille, en neuf</p>
+        <div class="r"><span>20 pieds</span><div class="br" style="width:72.6%">2 835 $</div></div>
+        <div class="r"><span>40 pieds</span><div class="br b" style="width:100%">3 905 $ <em>· × 1,4</em></div></div>
+        <p class="lab" style="margin-top:.8vh">État, 40 pieds</p>
+        <div class="r"><span>Occasion</span><div class="br" style="width:57.9%">2 260 $</div></div>
+        <div class="r"><span>Neuf</span><div class="br b" style="width:100%">3 905 $ <em>· + 70 %</em></div></div>
+        <div class="k"><span class="chip on">Acier : la matière</span><span class="chip">Port proche : moins cher</span></div>
       </div>
       <div class="bloc b"><b class="gros">Chine</b><span>la grande majorité des conteneurs y est fabriquée</span></div>
     </div>
@@ -253,11 +298,15 @@ Pour une entreprise, c'est un espace de stockage sans construire d'entrepôt. Ma
       <div class="loueurs"><span class="lab">Loueurs</span><span class="chip">Triton, n° 1 : 7,4 millions d'EVP</span><span class="chip">Textainer</span><span class="chip">Florens</span></div>
     </div>
     <div class="dr">
-      <div class="carte liste">
-        <p class="lab">Trois façons de louer</p>
-        <div class="it"><i>1</i><p><b>Longue durée, pour les armateurs</b>5 à 8 ans, autour de 1,15 $ par jour</p></div>
-        <div class="it"><i>2</i><p><b>Aller simple, de la Chine vers l'Europe</b>environ 1 700 $ le 40 pieds, Shanghai → Rotterdam (juin 2024)</p></div>
-        <div class="it"><i>3</i><p><b>Au mois, pour stocker en France</b>20 pieds : 149 à 250 € · 40 pieds : 299 à 350 € · livraison : 300 à 600 €</p></div>
+      <div class="frise">
+        <p class="lab">Trois façons de louer, de la plus courte à la plus longue</p>
+        <div class="c3">
+          <div><b class="gros">≈ 1 700 $</b><strong>Aller simple</strong><span>le 40 pieds, Shanghai → Rotterdam (juin 2024)</span></div>
+          <div><b class="gros">149 à 250 €</b><strong>Au mois, en France</strong><span>le 20 pieds, pour stocker, livraison 300 à 600 €</span></div>
+          <div><b class="gros" style="color:var(--bleu)">1,15 $ par jour</b><strong>Longue durée</strong><span>5 à 8 ans, pour les armateurs</span></div>
+        </div>
+        <div class="axe"><i style="left:14%"></i><i style="left:50%"></i><i style="left:86%;border-color:var(--bleu)"></i></div>
+        <div class="c3 lab"><span>1 trajet</span><span>1 mois</span><span>5 à 8 ans</span></div>
       </div>
       <div class="vs">
         <div class="bloc c"><p class="lab">Louer un 20 pieds, par mois</p><b class="gros">149 à 250 €</b><span>un coût variable : on arrête quand le besoin s'arrête</span></div>
@@ -319,11 +368,12 @@ Reste à savoir combien coûte le voyage.</aside>
           <p class="m"><b>4 707 $</b><span>Bourse de Shanghai, le 11/12</span></p>
         </div>
       </div>
-      <div class="carte" style="flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:1vh">
+      <div class="couches">
         <p class="lab">Le prix payé</p>
-        <div class="somme"><span class="chip on">Fret de base</span><em>+</em><span class="chip">Carburant</span><em>+</em><span class="chip">Saison</span><em>+</em><span class="chip">Carbone</span></div>
-        <p class="lig"><b>Spot</b><span>le prix du jour, il suit le marché</span></p>
-        <p class="lig"><b>Contrat</b><span>un prix fixé pour un an</span></p>
+        <div class="z">
+          <div class="py"><div style="width:46%">+ Carbone</div><div style="width:62%">+ Saison</div><div style="width:80%">+ Carburant</div><div class="on" style="width:100%">Fret de base</div></div>
+          <div class="sc"><div style="background:var(--encre)"><b>Spot</b><br>le prix du jour</div><div style="background:var(--bleu)"><b>Contrat</b><br>fixé pour un an</div></div>
+        </div>
       </div>
     </div>
   </div>
@@ -364,20 +414,14 @@ Trois indices donnent trois prix proches, entre 4 000 et 4 700 dollars, parce qu
       </div>
     </div>
     <div class="dr">
-      <div class="sens up">
-        <p class="tt"><svg class="fl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#ff0000"/><path d="M12 6.2 L17.2 12.6 H14 V17.8 H10 V12.6 H6.8 Z" fill="#fff"/></svg>Fait monter le prix</p>
-        <p class="l"><b>Les conflits</b><span>détroit d'Ormuz : trafic − 95 % en mars 2026</span></p>
-        <p class="l"><b>Le carburant</b><span>pic à 926 $ la tonne en octobre 2026</span></p>
-        <p class="l"><b>La saison</b><span>hausse 9 semaines avant le Nouvel An chinois</span></p>
-        <p class="l"><b>Les ports saturés</b><span>Shanghai : 44 h d'attente, contre 24 h</span></p>
-        <p class="l"><b>Le carbone</b><span>170 $ par 40 pieds (surcharge Maersk)</span></p>
-        <p class="l"><b>Départs annulés</b><span>37 sur 723 : les armateurs réduisent l'offre</span></p>
-      </div>
-      <div class="sens dn">
-        <p class="tt"><svg class="fl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#008000"/><path d="M12 17.8 L17.2 11.4 H14 V6.2 H10 V11.4 H6.8 Z" fill="#fff"/></svg>Fait baisser le prix</p>
-        <p class="l"><b>Trop de navires</b><span>offre + 9,6 %, demande + 2,3 %</span></p>
-        <p class="l"><b>Les commandes</b><span>en construction : + de 40 % de la flotte</span></p>
-        <p class="l"><b>Le retour par Suez</b><span>deux tiers de la capacité, décembre 2026</span></p>
+      <div class="bal">
+        <svg viewBox="0 0 515 150" aria-hidden="true"><g transform="rotate(-9 257 46)"><rect x="52" y="42" width="410" height="8" rx="4" fill="#0a0a0a"/><path d="M70 50 L40 108 H100 Z" fill="none" stroke="#0a0a0a" stroke-width="2"/><path d="M445 50 L415 108 H475 Z" fill="none" stroke="#0a0a0a" stroke-width="2"/><rect x="22" y="108" width="96" height="14" rx="7" fill="#ff0000"/><rect x="397" y="108" width="96" height="14" rx="7" fill="#008000"/></g><path d="M257 40 L237 146 H277 Z" fill="#0a0a0a"/><circle cx="257" cy="44" r="9" fill="#fff" stroke="#0a0a0a" stroke-width="4"/></svg>
+        <div class="col2">
+          <div><p class="lab r" style="margin-bottom:1vh">Fait monter le prix</p>
+            <div class="lst"><b>− 95 %</b><span>de trafic à Ormuz, mars 2026</span><b>926 $</b><span>la tonne de carburant, octobre</span><b>9 sem.</b><span>avant le Nouvel An chinois</span><b>44 h</b><span>d'attente à Shanghai</span><b>170 $</b><span>de carbone par 40 pieds</span><b>37/723</b><span>départs annulés</span></div></div>
+          <div><p class="lab v" style="margin-bottom:1vh">Fait baisser le prix</p>
+            <div class="lst"><b>+ 9,6 %</b><span>d'offre, + 2,3 % de demande</span><b>40 %</b><span>de la flotte en commande</span><b>2/3</b><span>de la capacité revient par Suez</span></div></div>
+        </div>
       </div>
     </div>
   </div>
@@ -400,26 +444,30 @@ Cette année, c'est le détroit d'Ormuz, le passage du pétrole du Golfe : son t
       <div class="mer"><svg viewBox="0 0 22 30" aria-hidden="true"><line x1="11" y1="1" x2="11" y2="19" stroke="#0a0a0a" stroke-width="2.4" stroke-linecap="round"/><polygon points="11,29 3.5,17 18.5,17" fill="#0a0a0a"/></svg><b>27 à 35 jours de mer</b><span>selon la route, Suez ou le Cap</span></div>
       <div class="p"><img class="ph" src="../assets/photos/le-havre.jpg" alt="Porte-conteneurs ONE Tribute en escale à Port 2000, Le Havre"><span class="chip on">Le Havre, Port 2000</span></div>
     </div>
-    <div class="facture">
-      <div class="tete"><p class="lab">40 pieds high cube, prix du 10/12/2026</p><p class="lab" style="white-space:nowrap">1 € = 1,0733 $</p></div>
-      <div class="li"><p>Départ de Shanghai<span>manutention et documents</span></p><b>≈ 335 €</b></div>
-      <div class="li f"><p><strong>Fret maritime</strong><span>4 244 $ Shanghai → Rotterdam, référence pour Le Havre</span></p><b>3 954 €</b></div>
-      <div class="li"><p>Surcharge carbone européenne<span>170 $ chez Maersk, fin 2026</span></p><b>158 €</b></div>
-      <div class="li"><p>Arrivée au Havre<span>manutention 228 €, sûreté, documents, transition énergétique</span></p><b>455 €</b></div>
-      <div class="li"><p>Dédouanement<span>commissionnaire en douane, tarif Forto 2026</span></p><b>105 €</b></div>
-      <div class="li"><p>Camion du Havre à la région parisienne<span>par la route</span></p><b>≈ 650 €</b></div>
-      <div class="li"><p>Assurance<span>0,2 % de la valeur assurée (75 000 $ de baskets)</span></p><b>≈ 163 €</b></div>
-      <div class="tot"><p><strong>Total jusqu'à l'entrepôt</strong><span>hors droits, TVA et surcharges de saison</span></p><b>≈ 5 820 €</b></div>
+    <div class="ticket">
+      <div class="hd"><b>SHANGHAI → LE HAVRE</b><br>1 x CONTENEUR 40 PIEDS HIGH CUBE<br>10/12/2026 · 1 EUR = 1,0733 USD</div>
+      <div class="l"><span>Départ Shanghai</span><u></u><span>≈ 335 €</span></div>
+      <div class="l f"><span>FRET (réf. Rotterdam)</span><u></u><span>3 954 €</span></div>
+      <div class="l"><span>Carbone (Europe)</span><u></u><span>158 €</span></div>
+      <div class="l"><span>Arrivée Le Havre</span><u></u><span>455 €</span></div>
+      <div class="l"><span>Dédouanement</span><u></u><span>105 €</span></div>
+      <div class="l"><span>Camion → Paris</span><u></u><span>≈ 650 €</span></div>
+      <div class="l"><span>Assurance (75 000 $)</span><u></u><span>≈ 163 €</span></div>
+      <div class="t"><span>TOTAL</span><span>≈ 5 820 €</span></div>
+      <p class="ft">Hors droits de douane, TVA<br>et surcharges de saison</p>
+      <div class="code"></div>
     </div>
     <div class="dr">
       <div class="bloc b"><b class="gros">≈ 253 € par palette</b><span>23 palettes Europe (80 × 120 cm) par 40 pieds, soit 2 EVP</span></div>
       <div class="bloc n"><b class="gros">≈ 1,16 € par paire</b><span>notre hypothèse : 5 000 paires de baskets à 15 $</span></div>
       <div class="bloc c"><b class="gros">68 %</b><span>de la facture, c'est le fret maritime</span></div>
-      <div class="carte modes">
+      <div class="mod3">
         <p class="lab">Et par un autre mode ?</p>
-        <p class="m"><b>Bateau</b><span>27 à 35 jours, le moins cher</span></p>
-        <p class="m"><b>Train</b><span>15 à 22 jours, 6 000 à 9 000 $ le conteneur</span></p>
-        <p class="m"><b>Avion</b><span>5 à 7 jours, 4,59 $ le kilo</span></p>
+        <div class="c">
+          <div><svg viewBox="0 0 24 24"><path d="M2 15h20l-3 6H5z"/><rect x="6" y="9" width="5" height="5"/><rect x="12" y="5" width="6" height="9"/></svg><span class="lab">Bateau</span><b>27 à 35 j</b><span>le moins cher</span></div>
+          <div><svg viewBox="0 0 24 24"><path d="M6 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zm0 3v5h12V6z"/><circle cx="8" cy="21" r="1.8"/><circle cx="16" cy="21" r="1.8"/></svg><span class="lab">Train</span><b>15 à 22 j</b><span>6 000 à 9 000 $</span></div>
+          <div><svg viewBox="0 0 24 24"><path d="M22 2 2 10l7 3 3 8z"/></svg><span class="lab">Avion</span><b>5 à 7 j</b><span>4,59 $ le kilo</span></div>
+        </div>
       </div>
       <div class="carte inco">
         <p class="lab">Qui paie ? L'incoterm (règle du contrat)</p>
