@@ -45,7 +45,7 @@ section:first-of-type{border-top:0}
 .pied{position:absolute;bottom:2.3vh;left:var(--g);right:7vw;font-size:var(--fs-sm);font-weight:300;color:var(--sourdine);z-index:3;white-space:nowrap;overflow:hidden;display:block;line-height:1.6}
 .pied a{color:var(--bleu);text-decoration:none;font-weight:400}
 .pied a:hover{color:var(--encre)}
-.pied img{height:1.25em;width:auto;display:inline-block;vertical-align:-.25em}
+.pied img{height:1.5em;width:auto;display:inline-block;vertical-align:-.25em}
 .lg-i{position:absolute;top:3.4vh;right:2.6vw;height:3.6vh;width:auto;z-index:6;display:block}
 h2{font-size:var(--fs-titre);font-weight:600;letter-spacing:-.035em;line-height:1.04;margin:0 0 2.4vh;flex:none;padding-right:13vw;min-height:5.2vh}
 .ress{font-size:var(--fs-sm);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--bleu);margin:-1.4vh 0 .9vh}
@@ -68,7 +68,7 @@ img.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(-
 .pc .im{flex:none;height:33vh;position:relative}
 .pc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pc .im .chip{position:absolute;left:1vw;top:1.4vh}
-.pc .tx{flex:1;padding:1.2vh 1.3vw 1.4vh;display:flex;flex-direction:column;justify-content:center;gap:.55vh}
+.pc .tx{flex:1;padding:1.3vh 1.3vw 1.4vh;display:flex;flex-direction:column;justify-content:flex-start;gap:.55vh}
 .pc .tx .gros{margin:.2vh 0 .3vh}
 .pc .tx p{line-height:1.32}
 .etats{display:flex;gap:.5vw;flex-wrap:nowrap;margin-top:.4vh}
@@ -87,7 +87,7 @@ img.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(-
 #s2 .photo{flex:1;min-height:0;position:relative}
 #s2 .photo .chip{position:absolute;left:1vw;top:1.4vh}
 #s2 .dr{display:flex;flex-direction:column;gap:1.5vh;min-height:0}
-.liste{display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:1vh}
+.liste{display:flex;flex-direction:column;flex:1;justify-content:space-around;gap:1vh}
 .liste .it{display:grid;grid-template-columns:2.6vw 1fr;gap:.9vw;align-items:start}
 .liste .it i{font-style:normal;font-size:var(--fs-chiffre);font-weight:500;color:var(--bleu);line-height:1}
 .liste .it b{display:block;font-weight:600;font-size:clamp(16px,1.35vw,1.3rem);letter-spacing:-.01em;margin-bottom:.2vh}
@@ -114,6 +114,7 @@ img.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(-
 #s3 .duo{display:grid;grid-template-columns:1.25fr 1fr;gap:1vw;flex:none}
 .ind{display:grid;grid-template-columns:1.28fr 1fr;gap:1vw;flex:none;align-items:stretch}.ind .preuve{display:flex;align-items:center}
 .tri{display:flex;flex-direction:column;justify-content:space-between;gap:.6vh}.tri .m{display:flex;flex-direction:column;line-height:1.2}.tri .m b{font-size:clamp(17px,1.5vw,1.45rem);font-weight:600;letter-spacing:-.02em}.tri .m span{color:var(--sourdine);font-size:var(--fs-sm)}
+.leg{display:flex;align-items:center;gap:.5vw;font-size:var(--fs-sm);color:var(--sourdine);margin-top:.6vh}.leg i{width:.9em;height:.9em;border-radius:999px;display:inline-block;margin-left:.8vw}.leg i:first-child{margin-left:0}
 .somme{display:flex;flex-wrap:wrap;gap:.7vh .45vw;align-items:center;margin-top:.9vh}
 .somme em{font-style:normal;font-weight:600;color:var(--bleu);font-size:1.2em;line-height:1}
 
@@ -128,11 +129,11 @@ img.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(-
 .routes{display:grid;grid-template-columns:1fr 1fr;gap:1vw;flex:none}
 #s4 .dr{display:flex;flex-direction:column;gap:1.4vh;min-height:0}
 .sens{border-radius:var(--r);background:#fff;padding:1.6vh 1.3vw;display:flex;flex-direction:column;gap:1vh;min-height:0}
-.sens.up{border:2px solid var(--rouge);flex:5}.sens.dn{border:2px solid var(--vert);flex:3}
+.sens.up{border:2px solid var(--rouge);flex:6}.sens.dn{border:2px solid var(--vert);flex:3.4}
 .sens .tt{display:flex;align-items:center;gap:.7vw;font-size:var(--fs-sm);font-weight:600;letter-spacing:.13em;text-transform:uppercase}
 .sens.up .tt{color:var(--rouge)}.sens.dn .tt{color:var(--vert)}
 .fl{width:1.9em;height:1.9em;flex:none}
-.sens .l{display:grid;grid-template-columns:8.4em 1fr;gap:.8vw;line-height:1.28;align-items:baseline;flex:1}
+.sens .l{display:grid;grid-template-columns:8.6em 1fr;gap:.8vw;line-height:1.28;align-items:center;flex:1;font-size:clamp(15px,1.2vw,1.15rem)}
 .sens .l b{font-weight:600}
 
 /* S5 exemple : le trajet en photos, la facture, puis le coût par produit */
@@ -194,48 +195,48 @@ img.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(-
     <article class="pc">
       <div class="im"><img src="../assets/photos/neuf-40hc.jpg" alt="Conteneur 40 pieds high cube neuf, bleu"><span class="chip on">Neuf, « premier voyage »</span></div>
       <div class="tx">
-        <p class="lab">40 pieds high cube, en France</p>
+        <p class="lab">40 pieds (12 m) high cube, en France</p>
         <b class="gros">4 500 à 6 200 €</b>
-        <p>20 pieds : <strong>2 200 à 6 000 €</strong></p>
-        <p>Sortie d'usine en Chine, 2026 : <strong>1 613 $</strong> le 20 pieds</p>
+        <p>20 pieds (6 m) : <strong>à partir de 2 200 €</strong></p>
+        <p>Usine Singamas, Chine, 2026 : <strong>1 613 $</strong> le 20 pieds</p>
       </div>
     </article>
     <article class="pc">
       <div class="im"><img src="../assets/photos/occasion-40hc.jpg" alt="Conteneur 40 pieds high cube d'occasion, gris"><span class="chip on">Occasion</span></div>
       <div class="tx">
-        <p class="lab">40 pieds high cube, en France</p>
+        <p class="lab">40 pieds (12 m) high cube, en France</p>
         <b class="gros">2 100 à 4 200 €</b>
-        <p>20 pieds : <strong>1 200 à 3 500 €</strong></p>
+        <p>20 pieds (6 m) : <strong>1 200 à 3 500 €</strong></p>
         <div class="etats"><span class="chip">Apte au transport</span><span class="chip">Étanche</span><span class="chip">En l'état, dès 900 €</span></div>
       </div>
     </article>
     <div class="fac">
       <div class="carte">
         <p class="lab">Ce qui fait le prix</p>
-        <p class="lig"><b>Acier</b><span>la matière première d'un conteneur neuf</span></p>
-        <p class="lig"><b>Taille</b><span>un 40 pieds high cube coûte 1,7 fois un 20 pieds, pas 2 fois</span></p>
-        <p class="lig"><b>État</b><span>le premier voyage vaut 30 à 60 % de plus que l'occasion</span></p>
+        <p class="lig"><b>Acier</b><span>la matière première</span></p>
+        <p class="lig"><b>Taille</b><span>40 pieds neuf : × 1,4 le prix d'un 20 pieds</span></p>
+        <p class="lig"><b>État</b><span>neuf : environ + 70 % face à l'occasion</span></p>
         <p class="lig"><b>Lieu</b><span>moins cher près d'un grand port</span></p>
       </div>
       <div class="bloc b"><b class="gros">Chine</b><span>la grande majorité des conteneurs y est fabriquée</span></div>
     </div>
     <div class="bande">
       <div class="pv">
-        <p class="lab">Prix médians affichés aux États-Unis, décembre 2026</p>
+        <p class="lab">Prix médians demandés aux États-Unis et au Canada, décembre 2026</p>
         <a class="preuve" href="https://shipping-containers.com/shipping-container-price-index/" target="_blank" rel="noopener"><img src="../assets/preuves/prix-index.png" alt="Indice de prix : 20 pieds d'occasion 1 728 dollars, 40 pieds high cube d'occasion 2 260 dollars, 20 pieds neuf 2 835 dollars, 40 pieds high cube neuf 3 905 dollars"></a>
       </div>
-      <div class="bloc n"><b class="gros">+ de 6 500 $</b><span>le 40 pieds high cube neuf au pic de 2021, contre 3 905 $ aujourd'hui aux États-Unis</span></div>
+      <div class="bloc n"><b class="gros">+ de 6 500 $</b><span>le 40 pieds high cube neuf au pic de 2021. Aujourd'hui : 3 905 $ en Amérique du Nord</span></div>
     </div>
   </div>
   <p class="pied">Sources : <a href="https://conseils.hellopro.fr/combien-coute-un-container-maritime-5968.html" target="_blank" rel="noopener">HelloPro</a>, prix en France ; <a href="https://shipping-containers.com/shipping-container-price-index/" target="_blank" rel="noopener">shipping-containers.com</a>, indice ; <a href="https://www.itiger.com/news/1133781322" target="_blank" rel="noopener">Singamas</a>, prix d'usine ; <a href="https://www.sec.gov/Archives/edgar/data/1660734/000166073426000005/trtn-20251231.htm" target="_blank" rel="noopener">Triton</a>, rapport 2025 ; <a href="https://www.shippingherald.com/container-equipment-prices-have-peaked-and-are-expected-to-moderate/" target="_blank" rel="noopener">Drewry</a>, 2021, (consultés le 16/12/2026). Recherche avec <img src="../assets/logo-claude.svg" alt="Claude"> Claude</p>
   <div class="num">1 / 5</div>
-  <aside class="notes">À votre avis, combien coûte un conteneur de douze mètres, tout neuf ? Moins qu'une voiture d'occasion. En France, on trouve un 40 pieds high cube neuf entre 4 500 et 6 200 euros.
+  <aside class="notes">À votre avis, combien coûte un conteneur de douze mètres, tout neuf ? Moins qu'on ne le pense. En France, un 40 pieds high cube, c'est-à-dire douze mètres de long et trente centimètres plus haut que le modèle standard, se vend neuf entre 4 500 et 6 200 euros.
 
-« Premier voyage », ça veut dire qu'il a fait un seul trajet, de son usine en Chine jusqu'ici. Presque tous les conteneurs du monde sont fabriqués là-bas.
+« Premier voyage » veut dire qu'il a fait un seul trajet, de son usine en Chine jusqu'ici. D'occasion, tout dépend de l'état : apte au transport, il peut repartir sur un navire. Seulement étanche, il sert à stocker.
 
-D'occasion, le prix dépend de l'état. S'il est encore apte au transport, il garde sa plaque de sécurité et il peut repartir sur un navire. S'il est seulement étanche, il sert à stocker.
+Sur la capture, ce sont les prix demandés en Amérique du Nord. Le neuf vaut environ 70 % de plus que l'occasion, et un 40 pieds ne coûte pas le double d'un 20 pieds.
 
-Pour un distributeur, c'est une réserve en plus pour un pic de saison, sans construire un entrepôt.</aside>
+Dans une supply chain, c'est aussi une réserve de stockage, sans construire d'entrepôt. Mais faut-il vraiment l'acheter ? On peut aussi le louer.</aside>
 </section>
 
 <!-- S2 louer (réf. : « Results & Benefits », blocs pleins à gauche et pile à droite) -->
@@ -245,8 +246,8 @@ Pour un distributeur, c'est une réserve en plus pour un pic de saison, sans con
   <div class="g">
     <div class="ga">
       <div class="duo">
-        <div class="bloc n"><b class="gros">47 %</b><span>des conteneurs du monde appartiennent à des loueurs, pas aux armateurs</span></div>
-        <div class="bloc b"><b class="gros">1,15 $ par jour</b><span>le loyer moyen d'un conteneur loué 5 à 8 ans par un armateur</span></div>
+        <div class="bloc n"><b class="gros">47 %</b><span>des conteneurs du monde sont à des loueurs, pas aux armateurs (les compagnies maritimes)</span></div>
+        <div class="bloc b"><b class="gros">1,15 $ par jour</b><span>le loyer moyen d'un conteneur en location longue durée</span></div>
       </div>
       <div class="photo"><img class="ph" src="../assets/photos/depot.jpg" alt="Conteneurs empilés dans un dépôt"><span class="chip on">Un dépôt de conteneurs</span></div>
       <div class="loueurs"><span class="lab">Loueurs</span><span class="chip">Triton, n° 1 : 7,4 millions d'EVP</span><span class="chip">Textainer</span><span class="chip">Florens</span></div>
@@ -254,25 +255,27 @@ Pour un distributeur, c'est une réserve en plus pour un pic de saison, sans con
     <div class="dr">
       <div class="carte liste">
         <p class="lab">Trois façons de louer</p>
-        <div class="it"><i>1</i><p><b>Longue durée, pour les armateurs</b>Un contrat de 5 à 8 ans, à environ 1,15 $ par jour et par conteneur.</p></div>
-        <div class="it"><i>2</i><p><b>Aller simple, de la Chine vers l'Europe</b>Environ 1 700 $ pour un 40 pieds high cube de Shanghai à Rotterdam (juin 2024).</p></div>
-        <div class="it"><i>3</i><p><b>Au mois, pour stocker en France</b>149 à 250 € par mois le 20 pieds, 299 à 350 € le 40 pieds, livraison de 300 à 600 € en plus.</p></div>
+        <div class="it"><i>1</i><p><b>Longue durée, pour les armateurs</b>5 à 8 ans, autour de 1,15 $ par jour</p></div>
+        <div class="it"><i>2</i><p><b>Aller simple, de la Chine vers l'Europe</b>environ 1 700 $ le 40 pieds, Shanghai → Rotterdam (juin 2024)</p></div>
+        <div class="it"><i>3</i><p><b>Au mois, pour stocker en France</b>20 pieds : 149 à 250 € · 40 pieds : 299 à 350 € · livraison : 300 à 600 €</p></div>
       </div>
       <div class="vs">
         <div class="bloc c"><p class="lab">Louer un 20 pieds, par mois</p><b class="gros">149 à 250 €</b><span>un coût variable : on arrête quand le besoin s'arrête</span></div>
         <div class="ou">ou</div>
         <div class="bloc c"><p class="lab">Acheter un 20 pieds d'occasion</p><b class="gros">1 200 à 3 500 €</b><span>un coût fixe : le conteneur reste, même vide</span></div>
       </div>
-      <p class="calc"><b>Notre calcul :</b> 12 mois de loyer à 200 € font 2 400 €, soit le prix d'un 20 pieds d'occasion. Pour un besoin de plus d'un an, acheter revient moins cher.</p>
+      <p class="calc"><b>Notre calcul :</b> à 200 € par mois, l'achat d'occasion est remboursé en 6 à 18 mois, hors livraison et revente.</p>
     </div>
   </div>
-  <p class="pied">Sources : <a href="https://www.sec.gov/Archives/edgar/data/1660734/000166073426000005/trtn-20251231.htm" target="_blank" rel="noopener">Triton</a>, rapport annuel 2025 ; <a href="https://dbrs.morningstar.com/research/480243" target="_blank" rel="noopener">Morningstar DBRS</a>, 04/05/2026 ; <a href="https://www.hellenicshippingnews.com/?p=1045470" target="_blank" rel="noopener">Container xChange</a>, 06/2024 ; <a href="https://conseils.hellopro.fr/combien-coute-un-container-maritime-5968.html" target="_blank" rel="noopener">HelloPro</a>, prix en France, (consultés le 16/12/2026). Recherche avec <img src="../assets/logo-claude.svg" alt="Claude"> Claude</p>
+  <p class="pied">Sources : Triton, <a href="https://www.sec.gov/Archives/edgar/data/1660734/000166073426000005/trtn-20251231.htm" target="_blank" rel="noopener">rapport 2025</a> et <a href="https://tritoninternational.com/company/sec-filings/rtf/19650777" target="_blank" rel="noopener">T2 2026</a> ; <a href="https://dbrs.morningstar.com/research/480243" target="_blank" rel="noopener">Morningstar DBRS</a>, 05/2026 ; <a href="https://www.hellenicshippingnews.com/?p=1045470" target="_blank" rel="noopener">Container xChange</a>, 06/2024 ; <a href="https://conseils.hellopro.fr/combien-coute-un-container-maritime-5968.html" target="_blank" rel="noopener">HelloPro</a>, (consultés le 16/12/2026). Recherche avec <img src="../assets/logo-claude.svg" alt="Claude"> Claude</p>
   <div class="num">2 / 5</div>
-  <aside class="notes">Un armateur n'est pas toujours propriétaire de ses conteneurs. Près d'un sur deux appartient à un loueur. Le plus gros s'appelle Triton : 7,4 millions d'EVP, c'est-à-dire d'équivalents vingt pieds, l'unité qu'on a vue en cours.
+  <aside class="notes">Qui possède les conteneurs qu'on voit sur les navires ? Pas toujours l'armateur, c'est-à-dire la compagnie maritime. Près d'un sur deux appartient à un loueur. Le premier, Triton, en gère 7,4 millions d'EVP, les équivalents vingt pieds vus en cours : un 40 pieds compte pour deux.
 
-Pourquoi louer ? C'est la même logique que le 3PL du cours : on transforme un coût fixe en coût variable. L'armateur paie environ un dollar par jour et rend le conteneur quand le commerce ralentit.
+Louer, c'est la logique de l'externalisation, comme avec le 3PL, le prestataire logistique : on remplace un coût fixe par un coût variable. L'armateur paie environ un dollar par jour et rend le conteneur quand l'activité baisse.
 
-Un commerçant peut faire pareil. Pour stocker ses produits de Noël, il loue un 20 pieds deux ou trois mois. D'après notre calcul, au-delà d'un an, il vaut mieux l'acheter d'occasion.</aside>
+Un commerçant fait pareil pour son stock de Noël. D'après notre calcul, à 200 euros par mois, l'achat est remboursé en six à dix-huit mois, sans compter la livraison.
+
+Voilà pour la boîte. Maintenant, combien coûte son voyage ?</aside>
 </section>
 
 <!-- S3 tarifs du fret (réf. : « Revenue Breakdown », barres proportionnelles) -->
@@ -282,6 +285,7 @@ Un commerçant peut faire pareil. Pour stocker ses produits de Noël, il loue un
   <div class="g">
     <div class="carte graph">
       <p class="lab">Prix moyen mondial du transport d'un 40 pieds, en dollars (indice WCI)</p>
+      <p class="leg"><i style="background:var(--encre)"></i>période calme<i style="background:var(--rouge)"></i>crise<i style="background:var(--bleu)"></i>aujourd'hui</p>
       <div class="barres">
         <div class="ba"><b>1 420</b><i style="height:11.8%"></i></div>
         <div class="ba h"><b>10 377</b><i style="height:86%"></i></div>
@@ -304,34 +308,34 @@ Un commerçant peut faire pareil. Pour stocker ses produits de Noël, il loue un
     <div class="dr">
       <div class="duo">
         <div class="bloc b"><b class="gros">4 244 $</b><span>Shanghai → Rotterdam, un 40 pieds, le 10/12/2026</span></div>
-        <div class="bloc n"><b class="gros">× 3</b><span>le prix moyen mondial par rapport à 2019</span></div>
+        <div class="bloc n"><b class="gros">× 3</b><span>environ, par rapport à la moyenne de 2019</span></div>
       </div>
       <div class="ind">
         <a class="preuve" href="https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/" target="_blank" rel="noopener"><img src="../assets/preuves/freightos.png" alt="Freightos, 8 décembre 2026 : Asie vers Europe du Nord à 4 071 dollars le 40 pieds"></a>
         <div class="carte tri">
-          <p class="lab">Trois indices, trois prix</p>
+          <p class="lab">Asie → Europe, selon l'indice</p>
           <p class="m"><b>4 244 $</b><span>Drewry, le 10/12</span></p>
           <p class="m"><b>4 071 $</b><span>Freightos, le 08/12</span></p>
           <p class="m"><b>4 707 $</b><span>Bourse de Shanghai, le 11/12</span></p>
         </div>
       </div>
-      <div class="carte" style="flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:1vh">
+      <div class="carte" style="flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:1vh">
         <p class="lab">Le prix payé</p>
-        <div class="somme"><span class="chip on">Fret de base</span><em>+</em><span class="chip">Carburant</span><em>+</em><span class="chip">Saison haute</span><em>+</em><span class="chip">Carbone</span><em>+</em><span class="chip">Manutention au port</span></div>
-        <p class="lig"><b>Spot</b><span>le prix du jour : il suit le marché, à la hausse comme à la baisse</span></p>
-        <p class="lig"><b>Contrat</b><span>un prix fixé pour un an : il sécurise l'approvisionnement</span></p>
+        <div class="somme"><span class="chip on">Fret de base</span><em>+</em><span class="chip">Carburant</span><em>+</em><span class="chip">Saison</span><em>+</em><span class="chip">Carbone</span></div>
+        <p class="lig"><b>Spot</b><span>le prix du jour, il suit le marché</span></p>
+        <p class="lig"><b>Contrat</b><span>un prix fixé pour un an</span></p>
       </div>
     </div>
   </div>
-  <p class="pied">Sources : <a href="https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry" target="_blank" rel="noopener">Drewry</a>, indice WCI ; <a href="https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/" target="_blank" rel="noopener">Freightos</a>, indice FBX ; <a href="https://www.shipuniverse.com/news/asia-europe-container-rates-jump-13-as-carriers-target-higher-2027-contracts/" target="_blank" rel="noopener">ShipUniverse</a>, indice SCFI ; <a href="https://www.maersk.com/fr-fr/logistics-explained/transportation-and-freight/2024/02/19/freight-shipping-costs-components" target="_blank" rel="noopener">Maersk</a>, composantes du prix, (consultés le 16/12/2026). Recherche avec <img src="../assets/logo-claude.svg" alt="Claude"> Claude</p>
+  <p class="pied">Sources : <a href="https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry" target="_blank" rel="noopener">Drewry</a>, indice WCI, relevés repris par <a href="https://freshplaza.com/africa/article/9646172/drewry-s-world-container-index-inched-up-1-to-5-937-per-40ft-container-this-week" target="_blank" rel="noopener">FreshPlaza</a>, <a href="https://www.hellenicshippingnews.com/drewry-world-container-index-down-by-5-1/" target="_blank" rel="noopener">Hellenic</a>, <a href="https://aa.com.tr/en/economy/container-freight-spot-rates-surge-80-since-middle-east-war-broke-out/3957409" target="_blank" rel="noopener">Anadolu</a>, <a href="https://www.thedcn.com.au/news/world-container-index-25-june-2026" target="_blank" rel="noopener">The DCN</a> ; <a href="https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/" target="_blank" rel="noopener">Freightos</a> ; <a href="https://www.shipuniverse.com/news/asia-europe-container-rates-jump-13-as-carriers-target-higher-2027-contracts/" target="_blank" rel="noopener">ShipUniverse</a> ; <a href="https://www.maersk.com/fr-fr/logistics-explained/transportation-and-freight/2024/02/19/freight-shipping-costs-components" target="_blank" rel="noopener">Maersk</a>, (consultés le 16/12/2026). Recherche avec <img src="../assets/logo-claude.svg" alt="Claude"> Claude</p>
   <div class="num">3 / 5</div>
-  <aside class="notes">Le prix du transport, lui, ne ressemble pas au prix d'un billet de train. Il change chaque semaine. Pour le suivre, les professionnels regardent des indices, comme un thermomètre. Celui de Drewry donne le prix moyen d'un 40 pieds sur les grandes routes du monde.
+  <aside class="notes">À votre avis, par combien le prix du transport a-t-il été multiplié depuis 2019 ? Environ trois. Ce prix change chaque semaine. Pour le suivre, on regarde un indice, une sorte de thermomètre. Le WCI, le World Container Index du cabinet Drewry, donne le prix moyen d'un 40 pieds sur les grandes routes.
 
-Regardez les barres. En 2019, 1 420 dollars. Pendant le Covid, plus de 10 000. Aujourd'hui, 4 358, trois fois le niveau d'avant.
+En noir, les périodes calmes. En rouge, les crises : plus de 10 000 dollars pendant le Covid.
 
-Pour nos achats, ça change tout : si le transport triple, le prix de revient du produit monte, et il faut le prévoir dans le budget d'approvisionnement.
+C'est un prix « spot », le prix du jour. Un gros importateur signe plutôt un contrat d'un an, pour sécuriser son approvisionnement et son prix de revient. Sur la capture, FEU veut dire un 40 pieds.
 
-Claude nous avait sorti trois indices avec trois prix différents. On a vérifié sur les pages de Drewry et de Freightos : chacun a sa méthode, donc on parle d'une fourchette de 4 000 à 4 700 dollars.</aside>
+Claude nous avait donné trois prix différents. On a vérifié sur les pages sources : chaque indice a sa méthode, on retient donc une fourchette. Mais pourquoi ça bouge autant ?</aside>
 </section>
 
 <!-- S4 facteurs (réf. : carte annotée à gauche, deux listes opposées à droite) -->
@@ -355,34 +359,35 @@ Claude nous avait sorti trois indices avec trois prix différents. On a vérifi�
         <span class="et" style="left:53%;top:25%">Détroit d'Ormuz</span>
       </div>
       <div class="routes">
-        <div class="bloc b"><b class="gros">27 jours</b><span>Shanghai → Rotterdam par le canal de Suez, environ 19 600 km</span></div>
+        <div class="bloc b"><b class="gros">27 jours</b><span>Shanghai → Rotterdam par le canal de Suez, 19 600 km à 16 nœuds</span></div>
         <div class="bloc n"><b class="gros">35 jours</b><span>par le Cap, environ 25 600 km, quand la mer Rouge est trop risquée</span></div>
       </div>
     </div>
     <div class="dr">
       <div class="sens up">
         <p class="tt"><svg class="fl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#ff0000"/><path d="M12 6.2 L17.2 12.6 H14 V17.8 H10 V12.6 H6.8 Z" fill="#fff"/></svg>Fait monter le prix</p>
-        <p class="l"><b>Les conflits</b><span>détroit d'Ormuz : trafic en baisse de 95 % en mars 2026, prix plus que doublés entre janvier et août</span></p>
-        <p class="l"><b>Le carburant</b><span>926 $ la tonne à Singapour en octobre 2026, au plus haut depuis au moins janvier 2024</span></p>
-        <p class="l"><b>La saison</b><span>les prix montent environ 9 semaines avant le Nouvel An chinois</span></p>
-        <p class="l"><b>Les ports saturés</b><span>44 heures d'attente à Shanghai, contre 24 un an plus tôt</span></p>
-        <p class="l"><b>Le carbone</b><span>170 $ par 40 pieds pour le marché européen du carbone (Maersk)</span></p>
+        <p class="l"><b>Les conflits</b><span>détroit d'Ormuz : trafic − 95 % en mars 2026</span></p>
+        <p class="l"><b>Le carburant</b><span>pic à 926 $ la tonne en octobre 2026</span></p>
+        <p class="l"><b>La saison</b><span>hausse 9 semaines avant le Nouvel An chinois</span></p>
+        <p class="l"><b>Les ports saturés</b><span>Shanghai : 44 h d'attente, contre 24 h</span></p>
+        <p class="l"><b>Le carbone</b><span>170 $ par 40 pieds (surcharge Maersk)</span></p>
+        <p class="l"><b>Départs annulés</b><span>37 sur 723 : les armateurs réduisent l'offre</span></p>
       </div>
       <div class="sens dn">
         <p class="tt"><svg class="fl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#008000"/><path d="M12 17.8 L17.2 11.4 H14 V6.2 H10 V11.4 H6.8 Z" fill="#fff"/></svg>Fait baisser le prix</p>
-        <p class="l"><b>Trop de navires</b><span>en 2026, l'offre de places grandit de 9,6 %, la demande de 2,3 %</span></p>
-        <p class="l"><b>Les commandes</b><span>les navires en construction pèsent plus de 40 % de la flotte actuelle</span></p>
-        <p class="l"><b>Le retour par Suez</b><span>environ deux tiers de la capacité y repasse en décembre 2026</span></p>
+        <p class="l"><b>Trop de navires</b><span>offre + 9,6 %, demande + 2,3 %</span></p>
+        <p class="l"><b>Les commandes</b><span>en construction : + de 40 % de la flotte</span></p>
+        <p class="l"><b>Le retour par Suez</b><span>deux tiers de la capacité, décembre 2026</span></p>
       </div>
     </div>
   </div>
   <p class="pied">Sources : <a href="https://unctad.org/press-material/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty" target="_blank" rel="noopener">CNUCED</a>, 26/11/2026 ; <a href="https://shipuniverse.com/news/drewry-world-container-index-rises-to-4358-as-december-freight-rate-recovery-continues" target="_blank" rel="noopener">Drewry</a>, 10/12/2026 ; <a href="https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/" target="_blank" rel="noopener">Freightos</a>, 08/12/2026 ; <a href="https://engine.online/news/east-of-suez-market-update-9-dec-853f" target="_blank" rel="noopener">ENGINE</a> ; <a href="https://www.freightwaves.com/news/ocean-rate-concerns-as-orders-for-new-container-ships-near-40-of-global-fleet" target="_blank" rel="noopener">FreightWaves</a> ; <a href="https://www.maersk.com/news/articles/2026/09/01/emissions-surcharge-ems-ess" target="_blank" rel="noopener">Maersk</a> ; <a href="https://porteconomicsmanagement.org/routing-options-shanghai-rotterdam/" target="_blank" rel="noopener">Port Economics</a>, (consultés le 16/12/2026). Recherche avec <img src="../assets/logo-claude.svg" alt="Claude"> Claude</p>
   <div class="num">4 / 5</div>
-  <aside class="notes">Pourquoi un navire ferait-il le tour de l'Afrique ? Regardez la carte. La route normale, en bleu, passe par le canal de Suez : 27 jours. Quand la mer Rouge devient dangereuse, les navires passent par le Cap, en rouge : 35 jours, donc plus de carburant et des navires occupés plus longtemps. Le prix monte.
+  <aside class="notes">Pourquoi un navire ferait-il le tour de l'Afrique ? Regardez la carte. La route normale, en bleu, passe par le canal de Suez : 27 jours jusqu'à Rotterdam, le grand port voisin du Havre. Quand la mer Rouge est dangereuse, on passe par le Cap, en rouge : 35 jours, plus de carburant, des navires occupés plus longtemps.
 
-C'est le premier facteur : les conflits. Viennent ensuite le carburant, la saison avant le Nouvel An chinois, les ports saturés, et le carbone. On retrouve la RSE du cours : le transporteur paie ses émissions en Europe et il le refacture.
+Cette année, c'est le détroit d'Ormuz, la porte du pétrole du Golfe : d'après la CNUCED, les prix ont plus que doublé entre janvier et août. S'ajoutent le carburant, la saison, les ports saturés et le carbone. C'est la RSE du cours : le transporteur paie ses émissions en Europe et les refacture. Les armateurs annulent aussi des départs pour tenir les prix.
 
-À l'inverse, il y a trop de navires. Les armateurs en ont commandé beaucoup, ce qui devrait faire baisser les prix dans les années qui viennent.</aside>
+À l'inverse, trop de navires ont été commandés. C'est l'offre et la demande. Passons à la facture.</aside>
 </section>
 
 <!-- S5 exemple chiffré (réf. : trajet en photos, facture au centre, résultats à droite) -->
@@ -392,49 +397,49 @@ C'est le premier facteur : les conflits. Viennent ensuite le carburant, la saiso
   <div class="g">
     <div class="trajet">
       <div class="p"><img class="ph" src="../assets/photos/shanghai.jpg" alt="Port de Yangshan, Shanghai"><span class="chip on">Shanghai, port de Yangshan</span></div>
-      <div class="mer"><svg viewBox="0 0 22 30" aria-hidden="true"><line x1="11" y1="1" x2="11" y2="19" stroke="#0a0a0a" stroke-width="2.4" stroke-linecap="round"/><polygon points="11,29 3.5,17 18.5,17" fill="#0a0a0a"/></svg><b>28 à 40 jours de mer</b><span>selon la route, Suez ou le Cap</span></div>
+      <div class="mer"><svg viewBox="0 0 22 30" aria-hidden="true"><line x1="11" y1="1" x2="11" y2="19" stroke="#0a0a0a" stroke-width="2.4" stroke-linecap="round"/><polygon points="11,29 3.5,17 18.5,17" fill="#0a0a0a"/></svg><b>27 à 35 jours de mer</b><span>selon la route, Suez ou le Cap</span></div>
       <div class="p"><img class="ph" src="../assets/photos/le-havre.jpg" alt="Porte-conteneurs ONE Tribute en escale à Port 2000, Le Havre"><span class="chip on">Le Havre, Port 2000</span></div>
     </div>
     <div class="facture">
-      <div class="tete"><p class="lab">Un 40 pieds high cube, décembre 2026</p><p class="lab">1 € = 1,0733 $</p></div>
-      <div class="li"><p>Départ de Shanghai<span>manutention et documents, estimation</span></p><b>≈ 335 €</b></div>
-      <div class="li f"><p><strong>Fret maritime</strong><span>4 244 $, prix « spot » Shanghai → Rotterdam du 10/12/2026</span></p><b>3 954 €</b></div>
+      <div class="tete"><p class="lab">40 pieds high cube, prix du 10/12/2026</p><p class="lab" style="white-space:nowrap">1 € = 1,0733 $</p></div>
+      <div class="li"><p>Départ de Shanghai<span>manutention et documents</span></p><b>≈ 335 €</b></div>
+      <div class="li f"><p><strong>Fret maritime</strong><span>4 244 $ Shanghai → Rotterdam, référence pour Le Havre</span></p><b>3 954 €</b></div>
       <div class="li"><p>Surcharge carbone européenne<span>170 $ chez Maersk, fin 2026</span></p><b>158 €</b></div>
       <div class="li"><p>Arrivée au Havre<span>manutention 228 €, sûreté, documents, transition énergétique</span></p><b>455 €</b></div>
-      <div class="li"><p>Dédouanement<span>par un commissionnaire en douane</span></p><b>105 €</b></div>
-      <div class="li"><p>Camion du Havre à la région parisienne<span>estimation</span></p><b>≈ 650 €</b></div>
-      <div class="li"><p>Assurance<span>estimation, 0,2 % de la valeur assurée</span></p><b>≈ 163 €</b></div>
-      <div class="tot"><p><strong>Total jusqu'à l'entrepôt</strong><span>hors droits de douane et TVA</span></p><b>≈ 5 820 €</b></div>
+      <div class="li"><p>Dédouanement<span>commissionnaire en douane, tarif Forto 2026</span></p><b>105 €</b></div>
+      <div class="li"><p>Camion du Havre à la région parisienne<span>par la route</span></p><b>≈ 650 €</b></div>
+      <div class="li"><p>Assurance<span>0,2 % de la valeur assurée (75 000 $ de baskets)</span></p><b>≈ 163 €</b></div>
+      <div class="tot"><p><strong>Total jusqu'à l'entrepôt</strong><span>hors droits, TVA et surcharges de saison</span></p><b>≈ 5 820 €</b></div>
     </div>
     <div class="dr">
-      <div class="bloc b"><b class="gros">≈ 253 € par palette</b><span>avec 23 palettes Europe dans un 40 pieds</span></div>
-      <div class="bloc n"><b class="gros">≈ 1,16 € par paire</b><span>notre hypothèse : 5 000 paires de baskets dans le conteneur</span></div>
+      <div class="bloc b"><b class="gros">≈ 253 € par palette</b><span>23 palettes Europe (80 × 120 cm) par 40 pieds, soit 2 EVP</span></div>
+      <div class="bloc n"><b class="gros">≈ 1,16 € par paire</b><span>notre hypothèse : 5 000 paires de baskets à 15 $</span></div>
       <div class="bloc c"><b class="gros">68 %</b><span>de la facture, c'est le fret maritime</span></div>
       <div class="carte modes">
         <p class="lab">Et par un autre mode ?</p>
-        <p class="m"><b>Bateau</b><span>28 à 40 jours, le moins cher</span></p>
+        <p class="m"><b>Bateau</b><span>27 à 35 jours, le moins cher</span></p>
         <p class="m"><b>Train</b><span>15 à 22 jours, 6 000 à 9 000 $ le conteneur</span></p>
         <p class="m"><b>Avion</b><span>5 à 7 jours, 4,59 $ le kilo</span></p>
       </div>
       <div class="carte inco">
-        <p class="lab">Qui paie ? L'incoterm le dit</p>
-        <p class="m"><b>EXW</b><span>l'acheteur paie tout, dès l'usine</span></p>
-        <p class="m"><b>FOB</b><span>l'acheteur paie à partir du navire</span></p>
-        <p class="m"><b>DAP</b><span>le vendeur livre jusqu'à l'entrepôt</span></p>
+        <p class="lab">Qui paie ? L'incoterm (règle du contrat)</p>
+        <p class="m"><b>EXW</b><span>l'acheteur paie tout : les 7 lignes</span></p>
+        <p class="m"><b>FOB</b><span>à partir du fret : ≈ 5 485 €</span></p>
+        <p class="m"><b>DAP</b><span>le vendeur livre à l'entrepôt</span></p>
       </div>
     </div>
   </div>
   <p class="pied">Sources : <a href="https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry" target="_blank" rel="noopener">Drewry</a>, 10/12/2026 ; <a href="https://assets.msc.com/api/public/content/ebc19b0991074bb198db661cd58ab097" target="_blank" rel="noopener">MSC France</a>, tarifs locaux 2026 ; <a href="https://www.maersk.com/news/articles/2026/09/01/emissions-surcharge-ems-ess" target="_blank" rel="noopener">Maersk</a> ; <a href="https://explore.forto.com/hubfs/General%20tariff/2026/July%202026/Q3%20General%20Tariff%20_%20France_valid%20until%202026-09-30.pdf" target="_blank" rel="noopener">Forto</a> ; <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html" target="_blank" rel="noopener">BCE</a> ; <a href="https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/" target="_blank" rel="noopener">Freightos</a> ; <a href="https://www.sino-shipping.com/freight-costs-from-china/rail-costs/average-rail-freight-costs-china-to-europe-per-container/" target="_blank" rel="noopener">Sino-Shipping</a> ; <a href="https://ship4wd.com/logistics-shipping/how-many-pallets-fit-in-a-container" target="_blank" rel="noopener">Ship4wd</a> ; <a href="https://iccwbo.org/business-solutions/incoterms-rules/" target="_blank" rel="noopener">ICC</a>, (consultés le 16/12/2026). Calcul avec <img src="../assets/logo-claude.svg" alt="Claude"> Claude</p>
   <div class="num">5 / 5</div>
-  <aside class="notes">Pour finir, un exemple. On fait venir un 40 pieds de baskets de Shanghai jusqu'à un entrepôt près de Paris.
+  <aside class="notes">Pour finir, notre exemple : un 40 pieds de baskets, de Shanghai à un entrepôt près de Paris. On a pris le prix vers Rotterdam, car l'indice ne donne pas Le Havre.
 
-Le plus gros poste, c'est le fret : presque 4 000 euros, soit deux tiers de la facture. Le reste, ce sont les deux ports, le commissionnaire qui s'occupe de la douane, le camion et l'assurance. Trois lignes sont des estimations, on l'a écrit.
+Le fret pèse deux tiers de la facture. Le reste : les deux ports, le commissionnaire en douane, le camion, l'assurance. Il manque les droits de douane, de 0 à 17 % selon le produit, et la TVA.
 
-Au total, environ 5 800 euros. Ça paraît beaucoup, mais divisé par 5 000 paires, ça fait un peu plus d'un euro la paire.
+Au total, environ 5 800 euros, soit 253 euros par palette, l'unité de la distribution, et à peine plus d'un euro la paire dans notre hypothèse.
 
-Le vrai coût, c'est le délai. Avec plus d'un mois de mer, il faut commander deux à trois mois avant, et garder du stock. Et selon l'incoterm, par exemple le départ usine vu en cours, ce n'est pas le même qui paie.
+Qui paie ? L'incoterm, la règle du contrat de vente. En EXW, départ usine, l'acheteur paie tout. En DAP, le vendeur livre jusqu'à l'entrepôt.
 
-Merci de votre attention, on prend vos questions.</aside>
+Le vrai coût, c'est le délai : un mois de mer, donc du stock de sécurité. Claude nous a aidés à chercher, chaque chiffre renvoie à sa source en bas des slides. Merci, on prend vos questions.</aside>
 </section>
 
 <div id="note" contenteditable="true" spellcheck="false" aria-label="Notes orateur"></div>
@@ -446,7 +451,7 @@ let i=0;
 const liens=[...document.querySelectorAll('.rail .liens a')];
 const barre=document.querySelector('.rail .bar i');
 const note=document.getElementById('note'), toast=document.getElementById('toast');
-const CLE='td-conteneurs-v1|notes|';
+const CLE='td-conteneurs-v2|notes|';
 function texteNote(k){ const s=secs[k]; return localStorage.getItem(CLE+s.id) ?? s.querySelector('.notes').textContent.trim(); }
 function maj(){ liens.forEach((a,k)=>a.classList.toggle('on',k===i)); if(barre) barre.style.height=((i+1)/secs.length*100)+'%'; secs[i].classList.add('vu'); if(document.activeElement!==note) note.textContent=texteNote(i); }
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){i=secs.indexOf(e.target);maj();}})},{threshold:.6});
